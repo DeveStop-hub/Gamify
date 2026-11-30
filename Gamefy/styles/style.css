@@ -1,0 +1,657 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background: linear-gradient(29deg, rgba(60, 42, 158, 1) 0%, rgba(59, 42, 159, 1) 39%);
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1170px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.card2 {
+    border-radius: 23px;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card2:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #E87D0E;
+}
+
+.work {
+    margin-bottom: 20px;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.header-item {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+button {
+    color: #FFFFFF;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    pointer-events: painted;
+    cursor: pointer;
+}
+
+header {
+    position: relative;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.games {
+    margin: 250px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.gam {
+    margin-left: 20px;
+}
+
+.seee {
+    background-color: #FFFFFF1C;
+    width: 100px;
+    height: 51px;
+    border: 1px solid #FFFFFF1C;
+    border-radius: 10px;
+    transition: all 0.5s;
+}
+
+.seee:hover {
+    background-color: rgba(59, 42, 159, 1);
+    border: 1px solid white;
+}
+
+.get {
+    background-color: #E87D0E;
+    width: 170px;
+    height: 53px;
+    border-radius: 40px;
+    border: #E87D0E;
+    margin-top: 34px;
+    transition: all 0.5s;
+}
+
+.get:hover {
+    transform: scale(1.1);
+    background-color: rgba(59, 42, 159, 1);
+    border: 1px solid #E87D0E;
+    color: #E87D0E;
+}
+
+.imog {
+    right: 420px;
+    bottom: 300px;
+    position: absolute;
+    width: 90px;
+    z-index: 2;
+}
+
+.ilog {
+    right: 530px;
+    bottom: 190px;
+    position: absolute;
+    width: 90px;
+    z-index: 2;
+}
+
+.si {
+    margin-top: 12px;
+}
+
+.fanat {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.f {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background-color: black;
+}
+
+.izog {
+    right: 240px;
+    bottom: 315px;
+    position: absolute;
+    width: 50px;
+    z-index: 2;
+}
+
+.logo {
+    transition: all 0.5s;
+}
+
+.logo:hover {
+    color: #545454;
+}
+
+.a {
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    transition: all 0.5s;
+}
+
+.a:hover {
+    color: #545454;
+}
+
+.text1 {
+    margin-top: 34px;
+    z-index: 3;
+}
+
+.by {
+    color: #E87D0E;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #FFFFFF;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+}
+
+h2 {
+    color: #FFFFFF;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.img1 {
+    top: -10px;
+    right: 40px;
+    position: absolute;
+    z-index: 1;
+}
+
+.img1 img {
+    max-width: 100%;
+    height: auto;
+}
+
+h3 {
+    color: #FFFFFF;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.parent1 {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.card {
+    font-family: "Poppins", sans-serif;
+    font-weight: 170;
+    font-style: normal;
+    color: #FFFFFF;
+    text-shadow: 2px 2px 5px #E87D0E;
+}
+
+.card-image {
+    max-width: 100%;
+    height: auto;
+    transition: all 0.5s;
+    border-radius: 20px;
+}
+
+.card-image:hover {
+    transform: translateY(-7px);
+    box-shadow: 1px 31px 28px 0px rgba(232, 125, 14, 0.3);
+}
+
+.nomer {
+    transition: all 0.5s;
+    margin-top: 5px;
+}
+
+.nomer:hover {
+    color: #015d26;
+}
+
+h1 {
+    color: #FFFFFF;
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 29px;
+    margin-top: 30px;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #ff0055,
+        #ffea00,
+        #00ff66,
+        #00f0ff,
+        #7b00ff,
+        #ff0055
+    );
+    background-size: 500% auto;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: rgbGamingUltra 4s infinite linear, rgbGlow 2s infinite ease-in-out;
+}
+
+@keyframes rgbGamingUltra {
+    0% {
+        background-position: 0% center;
+    }
+    100% {
+        background-position: 500% center;
+    }
+}
+
+@keyframes rgbGlow {
+    0%, 100% {
+        filter: drop-shadow(0 0 8px rgba(255, 0, 85, 0.6)) drop-shadow(0 0 20px rgba(0, 240, 255, 0.4));
+    }
+    33% {
+        filter: drop-shadow(0 0 8px rgba(0, 255, 102, 0.6)) drop-shadow(0 0 20px rgba(255, 234, 0, 0.4));
+    }
+    66% {
+        filter: drop-shadow(0 0 8px rgba(123, 0, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 0, 85, 0.4));
+    }
+}
+
+li {
+    color: #FFFFFF;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.parent4 {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px;
+}
+
+.foot {
+    background-color: black;
+    margin-top: 45px;
+    padding: 45px;
+}
+
+.card-icon_item {
+    display: flex;
+    align-items: center;
+    margin-left: 55px;
+    gap: 8px;
+}
+
+.lorem {
+    text-align: center;
+    margin-top: 70px;
+    margin-bottom: 90px;
+}
+
+.ou {
+    margin-top: 70px;
+}
+
+.spiderman {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1146px;
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 50px;
+}
+
+.spiderman img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.nav {
+    margin-top: 30px;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.contact {
+    background-color: #E87D0E;
+    border-radius: 6px;
+    width: 130px;
+    height: 51px;
+    border: #E87D0E;
+    transition: all 0.5s;
+}
+
+.contact:hover {
+    background-color: #00000000;
+    color: #E87D0E;
+    border: 1px solid #E87D0E;
+}
+
+.navi {
+    color: #FFFFFF;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    margin-right: 50px;
+    position: relative;
+    text-decoration: none;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.navi::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #E87D0E;
+    border-radius: 8px;
+    transition: width 0.3s ease;
+}
+
+.navi:hover {
+    color: #E87D0E;
+}
+
+.navi:hover::after {
+    width: 100%;
+}
+
+.mail form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.gameg {
+    margin-top: 74px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+/*  */
+.gmail {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 35px 40px;
+    border-radius: 15px;
+}
+
+.mail {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-left: auto;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 5px 6px 5px 14px;
+    width: 420px;
+    max-width: 100%;
+}
+
+.em {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    color: #000000;
+    min-width: 0;
+    padding: 8px 6px;
+}
+
+.go {
+    background-color: #E87D0E;
+    border: 1px solid #E87D0E;
+    border-radius: 6px;
+    padding: 9px 18px;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    white-space: nowrap;
+}
+
+.go:hover {
+    background-color: #ffffff;
+    color: #E87D0E;
+    border: 1px solid #E87D0E;
+}
+
+.seeee {
+    margin: 25px auto 0;
+    display: block;
+    background-color: #FFFFFF1C;
+    width: 100px;
+    height: 51px;
+    border: 1px solid #FFFFFF1C;
+    border-radius: 10px;
+    transition: all 0.5s;
+}
+
+.seeee:hover {
+    background-color: rgba(59, 42, 159, 1);
+    border: 1px solid white;
+}
+
+.ipsum {
+    margin-top: 70px;
+}
+
+.is {
+    margin-bottom: 70px;
+}
+
+.i {
+    border: none;
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    padding: 10px;
+    margin-left: 10px;
+    width: 45px;
+    height: 45px;
+    transition: all 0.5s;
+}
+
+.i:hover {
+    background-color: rgba(59, 42, 159, 1);
+}
+
+.fa-brands {
+    color: black;
+}
+
+.topc {
+    background-image: url("../images/Rectangle5.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 70px 20px;
+}
+
+.mobile {
+    text-align: center;
+}
+
+.parent2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 90px;
+}
+
+.parent3 {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 60px auto 0;
+}
+
+.our {
+    text-align: center;
+}
+
+.gameimg {
+    max-width: 100%;
+    height: auto;
+    margin: 4px;
+    transition: all 0.3s;
+}
+
+.gameimg:hover {
+    transform: scale(0.95);
+}
+
+@media (max-width: 1024px) {
+    .games {
+        margin-top: 100px;
+    }
+
+    .imog, .ilog, .izog {
+        display: none;
+    }
+
+    .img1 {
+        position: static;
+        max-width: 420px;
+    }
+
+    .navi {
+        margin-right: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .head, .header-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .nav {
+        justify-content: center;
+    }
+
+    .navi {
+        margin-right: 10px;
+    }
+
+    .games {
+        margin-top: 60px;
+        justify-content: center;
+    }
+
+    .gam {
+        margin-left: 0;
+    }
+
+    .card-icon_item {
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .parent3 {
+        margin: 30px auto 0;
+    }
+
+    .em {
+        width: 100%;
+    }
+
+    .foot {
+        padding: 30px 15px;
+    }
+
+    .parent4 {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+    }
+    .gmail {
+        padding: 25px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .mail {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .input-box {
+        width: 100%;
+    }
+}
